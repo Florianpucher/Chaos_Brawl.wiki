@@ -32,6 +32,7 @@ public class SystemX extends IteratingSystem{
 
    public SystemX(){
       super(Family.all(XComponent.class).get());
+      xMapper = ComponentMapper.getFor(XComponent.class);
    }
 
    public void processEntity(Entity entity, float deltaTime){
