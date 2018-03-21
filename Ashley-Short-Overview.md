@@ -36,6 +36,6 @@ public class SystemX extends IteratingSystem{
    }
 
    public void processEntity(Entity entity, float deltaTime){
-      System.out.println();
+      System.out.println(xMapper.get(entity).name);
    }
 ```
