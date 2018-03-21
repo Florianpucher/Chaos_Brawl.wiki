@@ -10,7 +10,7 @@ Entity is an object that has a couple of components.
 ``` java
 public class EntityX extends Entity{
    public EntityX(){
-      addComponent(X.class);  
+      addComponent(XComponent.class);  
    } 
 }
 ```
