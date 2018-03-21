@@ -2,7 +2,7 @@
 Ashley is an entity-component-system framework.
 For more information look at [ashley-github-page](https://github.com/libgdx/ashley/wiki).
 ## Engine
-core element of ashley. Here you can add, delete entities and systems.
+Core element of ashley. Here you can add, delete entities and systems.
 ## Entity
 Entity is an object that has a couple of components.
 
