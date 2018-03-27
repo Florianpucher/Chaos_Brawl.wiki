@@ -3,4 +3,4 @@
 
 
 # Screen State Diagram
-![screen state diagram](https://github.com/Florianpucher/Chaos_Brawl/blob/master/project_files/screen_state_diagram.png)
+[![screen state diagram](https://github.com/Florianpucher/Chaos_Brawl/blob/master/project_files/screen_state_diagram.png)](https://github.com/Florianpucher/Chaos_Brawl/blob/master/project_files/screen_state_diagram.png)
