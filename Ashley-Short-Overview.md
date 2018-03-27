@@ -22,7 +22,7 @@ public class World{
       engine.update(delta);
    }
 }
-
+```
 
 ## Entity
 Entity is an object that has a couple of components.
