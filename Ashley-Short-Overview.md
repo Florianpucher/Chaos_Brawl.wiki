@@ -47,7 +47,7 @@ public class XComponent implements Component{
 }
 ```
 ## System
-Systems are presenting the logic. Here you can set which system should handle which bunch of entities depending on their components.
+Systems are presenting the logic. Here you can set what system should handle what bunch of entities depending on their components.
 ``` java
 public class SystemX extends IteratingSystem{
 
