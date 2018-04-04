@@ -1,1 +1,1 @@
-Continent is coming soon. :D
+Content is coming soon. :D
