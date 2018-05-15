@@ -1,1 +1,1 @@
-Content is coming soon. :D
+Run on your machine with gradlew test on windows and on linux with ./gradlew test in the project root folder.
